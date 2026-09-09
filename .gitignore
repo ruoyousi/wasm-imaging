@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+*.local
+
+# Rust / WASM build artifacts
+wasm-module/target/
+frontend/src/wasm/*.wasm
+frontend/src/wasm/*.d.ts
+frontend/src/wasm/*.js
+frontend/src/wasm/.gitignore
+frontend/src/wasm/package.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
