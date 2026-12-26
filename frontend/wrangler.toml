@@ -1,0 +1,14 @@
+# wasm-imaging 静态站点（Vite 构建产物）部署配置
+# 部署：在 frontend/ 目录执行
+#   $env:CLOUDFLARE_API_TOKEN = "<token>"; $env:CLOUDFLARE_ACCOUNT_ID = "<account_id>"
+#   npx wrangler deploy
+name = "wasm-imaging"
+compatibility_date = "2025-12-01"
+workers_dev = true
+
+routes = [
+  { pattern = "wasm-imaging.cd-ii.com", custom_domain = true }
+]
+
+[assets]
+directory = "./dist"
